@@ -1,1 +1,3 @@
 First line.
+
+Addition to file 1
